@@ -1,5 +1,591 @@
 {
-  "generated_at": "2026-11-27T00:23-05:00",
-  "generated_at_display": "Nov 27, 2026, 12:23 AM EST",
-  "weeks": []
+  "generated_at": "2026-12-01T00:24-05:00",
+  "generated_at_display": "Dec 1, 2026, 12:24 AM EST",
+  "weeks": [
+    {
+      "label": "Week of Dec 7",
+      "days": [
+        {
+          "date_label": "Mon, Dec 7",
+          "date_full": "Monday, December 7, 2026",
+          "closed": false,
+          "slots": [
+            {
+              "time": "5:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "6:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 3,
+              "full": false
+            }
+          ]
+        },
+        {
+          "date_label": "Tue, Dec 8",
+          "date_full": "Tuesday, December 8, 2026",
+          "closed": false,
+          "slots": [
+            {
+              "time": "4:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "4:00 pm",
+              "teacher": "Mr. S",
+              "spots_left": 2,
+              "full": false
+            },
+            {
+              "time": "4:00 pm",
+              "teacher": "Ms. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "4:00 pm",
+              "teacher": "Ms.V",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 2,
+              "full": false
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Mr. S",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Ms. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Ms.V",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "6:00 pm",
+              "teacher": "Mr. S",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "6:00 pm",
+              "teacher": "Ms. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "6:00 pm",
+              "teacher": "Ms.V",
+              "spots_left": 2,
+              "full": false
+            }
+          ]
+        },
+        {
+          "date_label": "Wed, Dec 9",
+          "date_full": "Wednesday, December 9, 2026",
+          "closed": false,
+          "slots": [
+            {
+              "time": "4:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 1,
+              "full": false
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Ms. G",
+              "spots_left": 0,
+              "full": true
+            }
+          ]
+        },
+        {
+          "date_label": "Thu, Dec 10",
+          "date_full": "Thursday, December 10, 2026",
+          "closed": false,
+          "slots": [
+            {
+              "time": "4:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "4:00 pm",
+              "teacher": "Mr. S",
+              "spots_left": 3,
+              "full": false
+            },
+            {
+              "time": "4:00 pm",
+              "teacher": "Ms. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "4:00 pm",
+              "teacher": "Ms.V",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 2,
+              "full": false
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Mr. S",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Ms. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Ms.V",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "6:00 pm",
+              "teacher": "Mr. S",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "6:00 pm",
+              "teacher": "Ms. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "6:00 pm",
+              "teacher": "Ms.V",
+              "spots_left": 2,
+              "full": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Week of Dec 14",
+      "days": [
+        {
+          "date_label": "Mon, Dec 14",
+          "date_full": "Monday, December 14, 2026",
+          "closed": false,
+          "slots": [
+            {
+              "time": "4:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 1,
+              "full": false
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 1,
+              "full": false
+            }
+          ]
+        },
+        {
+          "date_label": "Tue, Dec 15",
+          "date_full": "Tuesday, December 15, 2026",
+          "closed": false,
+          "slots": [
+            {
+              "time": "4:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "4:00 pm",
+              "teacher": "Mr. S",
+              "spots_left": 2,
+              "full": false
+            },
+            {
+              "time": "4:00 pm",
+              "teacher": "Ms. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "4:00 pm",
+              "teacher": "Ms.V",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 2,
+              "full": false
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Mr. S",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Ms. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Ms.V",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "6:00 pm",
+              "teacher": "Mr. S",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "6:00 pm",
+              "teacher": "Ms. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "6:00 pm",
+              "teacher": "Ms.V",
+              "spots_left": 2,
+              "full": false
+            }
+          ]
+        },
+        {
+          "date_label": "Wed, Dec 16",
+          "date_full": "Wednesday, December 16, 2026",
+          "closed": false,
+          "slots": [
+            {
+              "time": "4:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 1,
+              "full": false
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Ms. G",
+              "spots_left": 1,
+              "full": false
+            }
+          ]
+        },
+        {
+          "date_label": "Thu, Dec 17",
+          "date_full": "Thursday, December 17, 2026",
+          "closed": false,
+          "slots": [
+            {
+              "time": "4:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "4:00 pm",
+              "teacher": "Mr. S",
+              "spots_left": 3,
+              "full": false
+            },
+            {
+              "time": "4:00 pm",
+              "teacher": "Ms. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "4:00 pm",
+              "teacher": "Ms.V",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 2,
+              "full": false
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Mr. S",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Ms. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Ms.V",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "6:00 pm",
+              "teacher": "Mr. S",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "6:00 pm",
+              "teacher": "Ms. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "6:00 pm",
+              "teacher": "Ms.V",
+              "spots_left": 2,
+              "full": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Week of Dec 21",
+      "days": [
+        {
+          "date_label": "Mon, Dec 21",
+          "date_full": "Monday, December 21, 2026",
+          "closed": false,
+          "slots": [
+            {
+              "time": "4:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 1,
+              "full": false
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 1,
+              "full": false
+            }
+          ]
+        },
+        {
+          "date_label": "Tue, Dec 22",
+          "date_full": "Tuesday, December 22, 2026",
+          "closed": false,
+          "slots": [
+            {
+              "time": "4:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "4:00 pm",
+              "teacher": "Mr. S",
+              "spots_left": 2,
+              "full": false
+            },
+            {
+              "time": "4:00 pm",
+              "teacher": "Ms. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "4:00 pm",
+              "teacher": "Ms.V",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 2,
+              "full": false
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Mr. S",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Ms. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Ms.V",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "6:00 pm",
+              "teacher": "Mr. S",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "6:00 pm",
+              "teacher": "Ms. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "6:00 pm",
+              "teacher": "Ms.V",
+              "spots_left": 2,
+              "full": false
+            }
+          ]
+        },
+        {
+          "date_label": "Wed, Dec 23",
+          "date_full": "Wednesday, December 23, 2026",
+          "closed": false,
+          "slots": [
+            {
+              "time": "4:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 1,
+              "full": false
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Ms. G",
+              "spots_left": 1,
+              "full": false
+            }
+          ]
+        },
+        {
+          "date_label": "Thu, Dec 24",
+          "date_full": "Thursday, December 24, 2026",
+          "closed": false,
+          "slots": [
+            {
+              "time": "4:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "4:00 pm",
+              "teacher": "Mr. S",
+              "spots_left": 3,
+              "full": false
+            },
+            {
+              "time": "4:00 pm",
+              "teacher": "Ms. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "4:00 pm",
+              "teacher": "Ms.V",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 2,
+              "full": false
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Mr. S",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Ms. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "5:00 pm",
+              "teacher": "Ms.V",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "6:00 pm",
+              "teacher": "Mr. S",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "6:00 pm",
+              "teacher": "Ms. G",
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "6:00 pm",
+              "teacher": "Ms.V",
+              "spots_left": 2,
+              "full": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
