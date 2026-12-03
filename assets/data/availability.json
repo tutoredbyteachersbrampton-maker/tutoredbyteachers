@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T16:53-05:00",
-  "generated_at_display": "Dec 3, 2026, 4:53 PM EST",
+  "generated_at": "2026-12-03T17:23-05:00",
+  "generated_at_display": "Dec 3, 2026, 5:23 PM EST",
   "weeks": [
     {
       "label": "Week of Dec 7",
@@ -142,8 +142,8 @@
             {
               "time": "5:00 pm",
               "teacher": "Mr. S",
-              "spots_left": 1,
-              "full": false
+              "spots_left": 0,
+              "full": true
             },
             {
               "time": "5:00 pm",
@@ -276,19 +276,25 @@
             {
               "time": "4:00 pm",
               "teacher": "Mr. G",
-              "spots_left": 0,
-              "full": true
+              "spots_left": 2,
+              "full": false
             },
             {
-              "time": "5:00 pm",
-              "teacher": "Mr. G",
+              "time": "4:00 pm",
+              "teacher": "Ms. G",
               "spots_left": 0,
               "full": true
             },
             {
               "time": "5:00 pm",
               "teacher": "Ms. G",
-              "spots_left": 1,
+              "spots_left": 0,
+              "full": true
+            },
+            {
+              "time": "6:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 3,
               "full": false
             }
           ]
@@ -379,14 +385,14 @@
             {
               "time": "4:00 pm",
               "teacher": "Mr. G",
-              "spots_left": 1,
+              "spots_left": 3,
               "full": false
             },
             {
               "time": "5:00 pm",
               "teacher": "Mr. G",
-              "spots_left": 1,
-              "full": false
+              "spots_left": 0,
+              "full": true
             }
           ]
         },
@@ -458,8 +464,8 @@
             {
               "time": "6:00 pm",
               "teacher": "Ms.V",
-              "spots_left": 1,
-              "full": false
+              "spots_left": 0,
+              "full": true
             }
           ]
         },
@@ -471,19 +477,25 @@
             {
               "time": "4:00 pm",
               "teacher": "Mr. G",
+              "spots_left": 2,
+              "full": false
+            },
+            {
+              "time": "4:00 pm",
+              "teacher": "Ms. G",
               "spots_left": 0,
               "full": true
             },
             {
               "time": "5:00 pm",
-              "teacher": "Mr. G",
-              "spots_left": 1,
-              "full": false
+              "teacher": "Ms. G",
+              "spots_left": 0,
+              "full": true
             },
             {
-              "time": "5:00 pm",
-              "teacher": "Ms. G",
-              "spots_left": 1,
+              "time": "6:00 pm",
+              "teacher": "Mr. G",
+              "spots_left": 3,
               "full": false
             }
           ]
@@ -556,7 +568,7 @@
             {
               "time": "6:00 pm",
               "teacher": "Ms.V",
-              "spots_left": 2,
+              "spots_left": 1,
               "full": false
             }
           ]
