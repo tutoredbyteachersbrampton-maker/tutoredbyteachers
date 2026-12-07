@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T16:23-05:00",
-  "generated_at_display": "Dec 7, 2026, 4:23 PM EST",
+  "generated_at": "2026-12-07T16:48-05:00",
+  "generated_at_display": "Dec 7, 2026, 4:48 PM EST",
   "weeks": [
     {
       "label": "Week of Dec 7",
@@ -380,198 +380,30 @@
         {
           "date_label": "Mon, Dec 21",
           "date_full": "Monday, December 21, 2026",
-          "closed": false,
-          "slots": [
-            {
-              "time": "4:00 pm",
-              "teacher": "Mr. G",
-              "spots_left": 2,
-              "full": false
-            },
-            {
-              "time": "5:00 pm",
-              "teacher": "Mr. G",
-              "spots_left": 0,
-              "full": true
-            }
-          ]
+          "closed": true,
+          "slots": [],
+          "closed_reason": "Christmas break"
         },
         {
           "date_label": "Tue, Dec 22",
           "date_full": "Tuesday, December 22, 2026",
-          "closed": false,
-          "slots": [
-            {
-              "time": "4:00 pm",
-              "teacher": "Mr. G",
-              "spots_left": 0,
-              "full": true
-            },
-            {
-              "time": "4:00 pm",
-              "teacher": "Mr. S",
-              "spots_left": 2,
-              "full": false
-            },
-            {
-              "time": "4:00 pm",
-              "teacher": "Ms. G",
-              "spots_left": 0,
-              "full": true
-            },
-            {
-              "time": "4:00 pm",
-              "teacher": "Ms.V",
-              "spots_left": 0,
-              "full": true
-            },
-            {
-              "time": "5:00 pm",
-              "teacher": "Mr. G",
-              "spots_left": 2,
-              "full": false
-            },
-            {
-              "time": "5:00 pm",
-              "teacher": "Mr. S",
-              "spots_left": 0,
-              "full": true
-            },
-            {
-              "time": "5:00 pm",
-              "teacher": "Ms. G",
-              "spots_left": 0,
-              "full": true
-            },
-            {
-              "time": "5:00 pm",
-              "teacher": "Ms.V",
-              "spots_left": 1,
-              "full": false
-            },
-            {
-              "time": "6:00 pm",
-              "teacher": "Mr. S",
-              "spots_left": 0,
-              "full": true
-            },
-            {
-              "time": "6:00 pm",
-              "teacher": "Ms. G",
-              "spots_left": 0,
-              "full": true
-            },
-            {
-              "time": "6:00 pm",
-              "teacher": "Ms.V",
-              "spots_left": 0,
-              "full": true
-            }
-          ]
+          "closed": true,
+          "slots": [],
+          "closed_reason": "Christmas break"
         },
         {
           "date_label": "Wed, Dec 23",
           "date_full": "Wednesday, December 23, 2026",
-          "closed": false,
-          "slots": [
-            {
-              "time": "4:00 pm",
-              "teacher": "Mr. G",
-              "spots_left": 2,
-              "full": false
-            },
-            {
-              "time": "4:00 pm",
-              "teacher": "Ms. G",
-              "spots_left": 0,
-              "full": true
-            },
-            {
-              "time": "5:00 pm",
-              "teacher": "Ms. G",
-              "spots_left": 0,
-              "full": true
-            },
-            {
-              "time": "6:00 pm",
-              "teacher": "Mr. G",
-              "spots_left": 3,
-              "full": false
-            }
-          ]
+          "closed": true,
+          "slots": [],
+          "closed_reason": "Christmas break"
         },
         {
           "date_label": "Thu, Dec 24",
           "date_full": "Thursday, December 24, 2026",
-          "closed": false,
-          "slots": [
-            {
-              "time": "4:00 pm",
-              "teacher": "Mr. G",
-              "spots_left": 0,
-              "full": true
-            },
-            {
-              "time": "4:00 pm",
-              "teacher": "Mr. S",
-              "spots_left": 3,
-              "full": false
-            },
-            {
-              "time": "4:00 pm",
-              "teacher": "Ms. G",
-              "spots_left": 0,
-              "full": true
-            },
-            {
-              "time": "4:00 pm",
-              "teacher": "Ms.V",
-              "spots_left": 0,
-              "full": true
-            },
-            {
-              "time": "5:00 pm",
-              "teacher": "Mr. G",
-              "spots_left": 2,
-              "full": false
-            },
-            {
-              "time": "5:00 pm",
-              "teacher": "Mr. S",
-              "spots_left": 0,
-              "full": true
-            },
-            {
-              "time": "5:00 pm",
-              "teacher": "Ms. G",
-              "spots_left": 0,
-              "full": true
-            },
-            {
-              "time": "5:00 pm",
-              "teacher": "Ms.V",
-              "spots_left": 0,
-              "full": true
-            },
-            {
-              "time": "6:00 pm",
-              "teacher": "Mr. S",
-              "spots_left": 0,
-              "full": true
-            },
-            {
-              "time": "6:00 pm",
-              "teacher": "Ms. G",
-              "spots_left": 0,
-              "full": true
-            },
-            {
-              "time": "6:00 pm",
-              "teacher": "Ms.V",
-              "spots_left": 1,
-              "full": false
-            }
-          ]
+          "closed": true,
+          "slots": [],
+          "closed_reason": "Christmas break"
         }
       ]
     }
