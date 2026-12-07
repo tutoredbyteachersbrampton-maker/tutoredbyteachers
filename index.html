@@ -82,6 +82,16 @@
         #scrollUp { left: 18px !important; right: auto !important; }
         /* Keep phone numbers on one line so they never wrap mid-number */
         a[href^="tel:"] { white-space: nowrap; }
+        /* CHRISTMAS 2026 — remove with the banner after Jan 4, 2027 */
+        .xmas-banner { background: linear-gradient(135deg, #406EFF 0%, #2447B8 100%); border-radius: 14px; padding: 22px 24px; margin-bottom: 30px; display: flex; align-items: center; justify-content: center; gap: 30px; }
+        .xmas-banner-text { text-align: center; }
+        .xmas-banner-text h2 { color: #ffffff; font-size: 26px; line-height: 1.25; margin: 0 0 6px; }
+        .xmas-banner-text p { color: #eef2ff; font-size: 16px; line-height: 1.5; margin: 0 0 8px; }
+        .xmas-banner-text p:last-child { margin-bottom: 0; }
+        .xmas-tree { width: 62px; height: auto; flex: 0 0 auto; }
+        .xmas-banner-btn { display: inline-block; background: #ffffff; color: #0A1633; border-radius: 999px; padding: 8px 22px; font-weight: 700; text-decoration: none; margin-left: 6px; white-space: nowrap; }
+        .xmas-banner-btn:hover { color: #2447B8; }
+        @media (max-width: 767px) { .xmas-tree { display: none; } .xmas-banner { padding: 18px 16px; } .xmas-banner-text h2 { font-size: 21px; } .xmas-banner-btn { margin: 6px 0 0; } }
     </style>
 </head>
 
@@ -229,6 +239,19 @@
          <img class="sl-shape shape_05" src="assets/img/icon/05.svg" alt="">
          <img class="sl-shape shape_06" src="assets/img/icon/06.svg" alt="">
          <img class="sl-shape shape_07" src="assets/img/shape/dot-box-5.svg" alt="">
+        <div class="container">
+            <!-- CHRISTMAS 2026 — REMOVE AFTER JAN 4, 2027: holiday closure banner + trees (styles: .xmas-banner in <head>) -->
+            <div class="xmas-banner">
+                <svg class="xmas-tree" viewBox="0 0 100 122" aria-hidden="true" focusable="false"><polygon points="50,8 52.4,14.6 59.6,15 54.4,19.6 56.2,26.8 50,23.2 43.8,26.8 45.6,19.6 40.4,15 47.6,14.6" fill="#FFD166"/><polygon points="50,22 74,62 26,62" fill="#7ED491"/><polygon points="50,44 82,86 18,86" fill="#5BC47E"/><polygon points="50,66 90,108 10,108" fill="#3FA866"/><rect x="44" y="108" width="12" height="12" fill="#8B5A2B"/><circle cx="40" cy="54" r="3.5" fill="#F14D5D"/><circle cx="60" cy="54" r="3.5" fill="#FFD166"/><circle cx="50" cy="74" r="3.5" fill="#F14D5D"/><circle cx="34" cy="76" r="3.5" fill="#FFD166"/><circle cx="66" cy="76" r="3.5" fill="#F14D5D"/><circle cx="44" cy="96" r="3.5" fill="#FFD166"/><circle cx="58" cy="96" r="3.5" fill="#F14D5D"/></svg>
+                <div class="xmas-banner-text">
+                    <h2>Merry Christmas from Tutored by Teachers!</h2>
+                    <p>We&rsquo;re taking a Christmas break &mdash; no tutoring sessions from Friday, December 18 to Sunday, January 3. Sessions resume Monday, January 4, 2027.</p>
+                    <p>You can still book a free trial for January.<a href="#contact" class="xmas-banner-btn">Book Your Free Trial</a></p>
+                </div>
+                <svg class="xmas-tree" viewBox="0 0 100 122" aria-hidden="true" focusable="false"><polygon points="50,8 52.4,14.6 59.6,15 54.4,19.6 56.2,26.8 50,23.2 43.8,26.8 45.6,19.6 40.4,15 47.6,14.6" fill="#FFD166"/><polygon points="50,22 74,62 26,62" fill="#7ED491"/><polygon points="50,44 82,86 18,86" fill="#5BC47E"/><polygon points="50,66 90,108 10,108" fill="#3FA866"/><rect x="44" y="108" width="12" height="12" fill="#8B5A2B"/><circle cx="40" cy="54" r="3.5" fill="#F14D5D"/><circle cx="60" cy="54" r="3.5" fill="#FFD166"/><circle cx="50" cy="74" r="3.5" fill="#F14D5D"/><circle cx="34" cy="76" r="3.5" fill="#FFD166"/><circle cx="66" cy="76" r="3.5" fill="#F14D5D"/><circle cx="44" cy="96" r="3.5" fill="#FFD166"/><circle cx="58" cy="96" r="3.5" fill="#F14D5D"/></svg>
+            </div>
+            <!-- CHRISTMAS 2026 END -->
+        </div>
         <div class="main-slider pt-10">
             <div class="container">
                 <div class="row align-items-center">
