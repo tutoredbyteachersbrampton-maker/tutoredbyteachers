@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T17:23-05:00",
-  "generated_at_display": "Dec 8, 2026, 5:23 PM EST",
+  "generated_at": "2026-12-08T18:23-05:00",
+  "generated_at_display": "Dec 8, 2026, 6:23 PM EST",
   "weeks": [
     {
       "label": "Week of Dec 7",
@@ -226,13 +226,19 @@
             {
               "time": "6:00 pm",
               "teacher": "Mr. S",
-              "spots_left": 0,
-              "full": true
+              "spots_left": 1,
+              "full": false
             },
             {
               "time": "6:00 pm",
               "teacher": "Ms. G",
-              "spots_left": 1,
+              "spots_left": 2,
+              "full": false
+            },
+            {
+              "time": "6:00 pm",
+              "teacher": "Ms.V",
+              "spots_left": 2,
               "full": false
             }
           ]
@@ -336,8 +342,8 @@
             {
               "time": "6:00 pm",
               "teacher": "Ms. G",
-              "spots_left": 0,
-              "full": true
+              "spots_left": 1,
+              "full": false
             },
             {
               "time": "6:00 pm",
