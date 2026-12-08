@@ -1,29 +1,10 @@
 {
-  "generated_at": "2026-12-07T16:53-05:00",
-  "generated_at_display": "Dec 7, 2026, 4:53 PM EST",
+  "generated_at": "2026-12-08T00:23-05:00",
+  "generated_at_display": "Dec 8, 2026, 12:23 AM EST",
   "weeks": [
     {
       "label": "Week of Dec 7",
       "days": [
-        {
-          "date_label": "Mon, Dec 7",
-          "date_full": "Monday, December 7, 2026",
-          "closed": false,
-          "slots": [
-            {
-              "time": "5:00 pm",
-              "teacher": "Mr. G",
-              "spots_left": 0,
-              "full": true
-            },
-            {
-              "time": "6:00 pm",
-              "teacher": "Mr. G",
-              "spots_left": 3,
-              "full": false
-            }
-          ]
-        },
         {
           "date_label": "Tue, Dec 8",
           "date_full": "Tuesday, December 8, 2026",
